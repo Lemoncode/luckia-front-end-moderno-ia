@@ -2,7 +2,7 @@ Quiero montar una diseño para un sitio web de una villa de Alquiler vacacional:
 
 - Es una villa que está frente al mar.
 
-- En cuanto a colores tematizado, algo mediterraneo, agradable y suave.
+- En cuanto a colores tematizado, algo mediterraneo, agradable y suave (te paso el logo de la villa para que puedas extraer info).
 
 - Los fotos de la villa y las vistas al mar saclas de unsplash o servicio similar.
 
